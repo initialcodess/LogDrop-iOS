@@ -1,0 +1,27 @@
+name: Notify Slack on iOS SDK release
+
+# The iOS SDK is published by hand (tag on this repo + CocoaPods trunk);
+# this workflow only announces stable tags in Slack.
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+.[0-9]+'
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify Slack
+        env:
+          SLACK_WEBHOOK: ${{ secrets.SLACK_SDK_RELEASE_WEBHOOK }}
+          VERSION: ${{ github.ref_name }}
+          TAG_URL: ${{ github.server_url }}/${{ github.repository }}/tree/${{ github.ref_name }}
+        run: |
+          if [ -z "$SLACK_WEBHOOK" ]; then echo "SLACK_SDK_RELEASE_WEBHOOK not set, skipping"; exit 0; fi
+          TEXT=":package: *iOS SDK ${VERSION}* yayınlandı
+          <${TAG_URL}|LogDrop-iOS ${VERSION}> (SPM / CocoaPods)"
+          jq -n --arg text "$TEXT" '{text: $text}' \
+            | curl -fsS -X POST -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK"
