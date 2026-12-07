@@ -1,0 +1,46 @@
+name: Notify Slack on iOS SDK release
+
+# The iOS SDK is published by hand (tag on this repo + CocoaPods trunk);
+# this workflow only announces stable tags in Slack.
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+.[0-9]+'
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # history + tags for the commit list
+          filter: blob:none    # skip the framework binaries' history
+
+      - name: Notify Slack
+        env:
+          SLACK_WEBHOOK: ${{ secrets.SLACK_SDK_RELEASE_WEBHOOK }}
+          VERSION: ${{ github.ref_name }}
+          TAG_URL: ${{ github.server_url }}/${{ github.repository }}/tree/${{ github.ref_name }}
+        run: |
+          VERSION="${VERSION#v}"
+          if [ -z "$SLACK_WEBHOOK" ]; then echo "SLACK_SDK_RELEASE_WEBHOOK not set, skipping"; exit 0; fi
+          TAG="${GITHUB_REF_NAME}"
+          PREV=$( { git tag --merged "$TAG" --sort=-v:refname | grep -E '^v?[0-9]+\.[0-9]+\.[0-9]+$' | grep -vxF "$TAG" | head -n 1; } || true)
+          SUBJECTS=$( { git log --no-merges --pretty='%s' "${PREV:+$PREV..}$TAG" \
+            | sed -E 's/ *\[skip ci\]//' \
+            | grep -vE '^(v?[0-9]+\.[0-9]+\.[0-9]+(-[A-Za-z0-9.]+)?|sync version.*)$' \
+            | sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g'; } || true)
+          TOTAL=$(printf '%s\n' "$SUBJECTS" | grep -c . || true)
+          CHANGES=""
+          if [ "$TOTAL" -gt 0 ]; then
+            CHANGES=$(printf '\n\n*Değişiklikler%s:*\n' "${PREV:+ ($PREV → $TAG)}")
+            CHANGES+=$'\n'$(printf '%s\n' "$SUBJECTS" | head -n 15 | sed 's/^/• /')
+            if [ "$TOTAL" -gt 15 ]; then CHANGES+=$'\n'"… ve $((TOTAL - 15)) commit daha"; fi
+          fi
+          TEXT=":package: *iOS SDK ${VERSION}* yayınlandı
+          <${TAG_URL}|LogDrop-iOS ${VERSION}> (SPM / CocoaPods)${CHANGES}"
+          jq -n --arg text "$TEXT" '{text: $text}' \
+            | curl -fsS -X POST -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK"
