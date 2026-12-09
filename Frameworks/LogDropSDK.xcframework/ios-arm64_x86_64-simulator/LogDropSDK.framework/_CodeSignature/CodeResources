@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/LogDropSDK-Swift.h</key>
 		<data>
-		1mhAyNsgLzPLKToE0i2ZMiSxuOE=
+		lYk5GrEvlBg7D80/Pl5TfQlb8k8=
 		</data>
 		<key>Headers/LogDropSDK.h</key>
 		<data>
@@ -14,51 +14,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		HN3KGcG76XpN7ut71EqJr8gYBv0=
+		VQXkgbkl+wx6NeD7Y9ZGqMSS/UU=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		gg5ubJgOVxY3gvseIG+EDzLsLKs=
+		ylGQOIm1jEivVd15ud6qtu803hM=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		JJJtgvPtPEHe/hZozykz7wCmHfk=
+		nBSDapWQzJLkp2kw5MIic4WcQfo=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		FfN/9/nC0nAhJe1v4tFsEhlWQlQ=
+		fT7J4v8PRU7u9tX+rlzxfxqj/0s=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		JJJtgvPtPEHe/hZozykz7wCmHfk=
+		nBSDapWQzJLkp2kw5MIic4WcQfo=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ead7Tj0u+d64B8X4vOLaFovKQdk=
+		58x5nqxK9M5/LXGF4aP6guGBCqE=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		gg5ubJgOVxY3gvseIG+EDzLsLKs=
+		ylGQOIm1jEivVd15ud6qtu803hM=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		S87Hu0J0dDvnQyi4POM951ZqEBE=
+		zDewzlH9rwX3SU9gS560sGlBrDQ=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		pzP0ZPGbVBcN+yuI/cAcd+H/ux4=
+		x4Pr7zRtlV7eW1UJq2M3/VjMqYM=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		S87Hu0J0dDvnQyi4POM951ZqEBE=
+		zDewzlH9rwX3SU9gS560sGlBrDQ=
 		</data>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zVGjLnzdcXNmQNn4HQYClix33dg=
+		/csO97S5ur3EfE1wsnen2XY2J1s=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		r+2GPKriCzayFV+r5bvhZUcc7Y8=
+		9KyZ3NLMp1eYpJ/n7XxQA7VpYJM=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rABHhuIQiYtgkwQydfpTV/AjuWJvtKFMPlWTnMBwezQ=
+			/eHD3iCcWzNOcoZ7QGBBMHEvVGVnaWkwlbpzQ5oTjHw=
 			</data>
 		</dict>
 		<key>Headers/LogDropSDK.h</key>
@@ -81,77 +81,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z8E8JYnqUeC3D/pdFhFfFavAD5WCrjxbWd2nmYbuiNA=
+			kB2nyQ5MpsK2isDsVuxtMVUOpQAME+803GedP4N3Nnw=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Jas1rkf4KM/GF71qh+TqxyZpgsFz9v9yVBnrjD1qLj0=
+			2K7/Qh/PfL7l1tDerv+cB4ORrvdaqxsRFNPNbljw1kc=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mdlWGGTPubLZgTiBpRrWyIPkGGecwdDPTwjA7rv7aqo=
+			cTBUV6QId1SIpEaa6W/RibpF8GLCZh2WWbbpUx263+I=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Jas1rkf4KM/GF71qh+TqxyZpgsFz9v9yVBnrjD1qLj0=
+			2K7/Qh/PfL7l1tDerv+cB4ORrvdaqxsRFNPNbljw1kc=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			buBc0qWKTqDsTiVQ+9hXgoLejAPyogqOX5kany9yo2g=
+			6NjhKG6aGlnHBW+zSenOZouk+5f1B9o9bpXX8KCezD8=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z8E8JYnqUeC3D/pdFhFfFavAD5WCrjxbWd2nmYbuiNA=
+			kB2nyQ5MpsK2isDsVuxtMVUOpQAME+803GedP4N3Nnw=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QUf61n3rman70LvCPfqHm3U5LVCc6hmCx10ZSk79+0M=
+			Ca22GvnfJTzq52V/qM6fEgE/9NKA6euXKLYepR5R2Ak=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LlJfc5DX6wcNt3/LxISMAwY28AV79Y4AwsLMgjXxYNI=
+			4l/LG9rO/GekGFlMmjQbh5UYAsjL6iA7oFft+ln+/cs=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QUf61n3rman70LvCPfqHm3U5LVCc6hmCx10ZSk79+0M=
+			Ca22GvnfJTzq52V/qM6fEgE/9NKA6euXKLYepR5R2Ak=
 			</data>
 		</dict>
 		<key>Modules/LogDropSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pdvNHwFzkJqufxhTn9jLHG5Ihs6GVSd6t03Liq3NUI8=
+			Dl+61BvPpCf2tvsUv4Sb5voj6ori6B4IbGXwEY21hNc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y+YVBBlEKkOTyd7aacjtk2x0mzjjWdfIphUjl8oYsfQ=
+			Fif3UoDkeu8u+Y/XfyRp06rhB9Av0haCyv+DUy0xqh8=
 			</data>
 		</dict>
 	</dict>
