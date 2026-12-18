@@ -22,6 +22,7 @@ import QuartzCore
 import SQLite3
 import SafariServices
 import Security
+import StoreKit
 import Swift
 import SwiftUI
 import SystemConfiguration
