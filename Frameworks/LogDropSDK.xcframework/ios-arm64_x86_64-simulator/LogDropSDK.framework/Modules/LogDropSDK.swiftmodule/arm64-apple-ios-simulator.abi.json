@@ -9,6 +9,46 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "LogDropSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "LogDropSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "LogDropSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "LogDropSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "LogDropSDK"
       },
       {
@@ -4251,6 +4291,30 @@
         "kind": "Import",
         "name": "UserNotifications",
         "printedName": "UserNotifications",
+        "declKind": "Import",
+        "moduleName": "LogDropSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "LogDropSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "StoreKit",
+        "printedName": "StoreKit",
+        "declKind": "Import",
+        "moduleName": "LogDropSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "LogDropSDK"
       },
@@ -14255,6 +14319,916 @@
   },
   "ConstValues": [
     {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5786,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 7822,
+      "length": 18,
+      "value": "\"0123456789abcdef\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13531,
+      "length": 12,
+      "value": "\"value.tckn\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13552,
+      "length": 12,
+      "value": "\"value.card\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13573,
+      "length": 12,
+      "value": "\"value.iban\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13593,
+      "length": 11,
+      "value": "\"value.jwt\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13629,
+      "length": 14,
+      "value": "\"value.bearer\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13658,
+      "length": 18,
+      "value": "\"value.privatekey\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13686,
+      "length": 13,
+      "value": "\"value.email\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13711,
+      "length": 16,
+      "value": "\"value.phone_tr\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13763,
+      "length": 5,
+      "value": "\"eyJ\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13811,
+      "length": 13,
+      "value": "\"PRIVATE KEY\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13868,
+      "length": 13,
+      "value": "\"-----BEGIN \""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13920,
+      "length": 7,
+      "value": "\"-----\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13971,
+      "length": 7,
+      "value": "\"earer\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 13994,
+      "length": 6,
+      "value": "\"asic\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 14016,
+      "length": 7,
+      "value": "\"EARER\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 14039,
+      "length": 6,
+      "value": "\"ASIC\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 19488,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 37072,
+      "length": 56,
+      "value": "[\"eyJ\", \"earer\", \"asic\", \"EARER\", \"ASIC\", \"PRIVATE KEY\"]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 37982,
+      "length": 5,
+      "value": "\":\/\/\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 41935,
+      "length": 9,
+      "value": "\"{param}\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 45919,
+      "length": 3,
+      "value": "\"s\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 45933,
+      "length": 3,
+      "value": "\"n\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 45948,
+      "length": 3,
+      "value": "\"b\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46063,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46083,
+      "length": 2,
+      "value": "99"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46093,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46112,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46120,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 46153,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46174,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46184,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46904,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46908,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46919,
+      "length": 3,
+      "value": "200"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46934,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 46992,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 47034,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 47138,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 47275,
+      "length": 26,
+      "value": "[0, 4, 8, 16, 32, 64, 128]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 47910,
+      "length": 2,
+      "value": "64"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 47944,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 47984,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48028,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48034,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "FloatLiteral",
+      "offset": 48088,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48188,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48192,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "FloatLiteral",
+      "offset": 48200,
+      "length": 3,
+      "value": "2.5"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48206,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "FloatLiteral",
+      "offset": 48214,
+      "length": 3,
+      "value": "3.5"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48220,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "FloatLiteral",
+      "offset": 48228,
+      "length": 3,
+      "value": "4.5"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48234,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 48238,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 50164,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 50212,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 50259,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 50298,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 50335,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 50359,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 50396,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 50972,
+      "length": 5,
+      "value": "\"***\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 51133,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 51182,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 51306,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 51437,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Dictionary",
+      "offset": 51484,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 51750,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 51910,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 52037,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 52073,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 52105,
+      "length": 5,
+      "value": "65536"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 52251,
+      "length": 3,
+      "value": "\"~\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 52943,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 52985,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "Array",
+      "offset": 53027,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 66571,
+      "length": 9,
+      "value": "\"\"***\"\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 66636,
+      "length": 7,
+      "value": "\"\"***\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 66698,
+      "length": 6,
+      "value": "\"true\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 66738,
+      "length": 7,
+      "value": "\"false\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 80076,
+      "length": 6,
+      "value": "\"null\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86266,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMasker.swift",
+      "kind": "StringLiteral",
+      "offset": 90452,
+      "length": 21,
+      "value": "\"…[TRUNCATED]\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/MaskingRules.swift",
+      "kind": "IntegerLiteral",
+      "offset": 529,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/MaskingRules.swift",
+      "kind": "Dictionary",
+      "offset": 695,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/MaskingRules.swift",
+      "kind": "StringLiteral",
+      "offset": 867,
+      "length": 21,
+      "value": "\"alwaysMaskedHeaders\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/MaskingRules.swift",
+      "kind": "Array",
+      "offset": 907,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/MaskingRules.swift",
+      "kind": "StringLiteral",
+      "offset": 959,
+      "length": 10691,
+      "value": "\"{\n \"version\": 3,\n \"note\": \"Built-in masking rules. Names are compared after normalisation: Turkish letters folded (ı→i, ş→s, ğ→g, ü→u, ö→o, ç→c), lower-cased, every non [a-z0-9] removed. 'exact' must equal the normalised name; 'suffix' must end it; 'exclude' wins over both.\",\n \"alwaysMaskedHeaders\": [\n  \"authorization\",\n  \"proxy-authorization\",\n  \"cookie\",\n  \"set-cookie\",\n  \"x-api-key\",\n  \"x-auth-token\",\n  \"x-session-token\",\n  \"x-logdrop-signature\"\n ],\n \"classes\": {\n  \"secret\": {\n   \"defaultOn\": true\n  },\n  \"finance\": {\n   \"defaultOn\": true\n  },\n  \"govid\": {\n   \"defaultOn\": true\n  },\n  \"personal\": {\n   \"defaultOn\": false\n  }\n },\n \"nameRules\": [\n  {\n   \"id\": \"secret.password\",\n   \"class\": \"secret\",\n   \"exact\": [\n    \"password\",\n    \"passwd\",\n    \"pwd\",\n    \"pass\",\n    \"passcode\",\n    \"passphrase\",\n    \"pin\",\n    \"pincode\",\n    \"sifre\",\n    \"parola\",\n    \"userpass\",\n    \"passwordhash\",\n    \"pwdhash\",\n    \"credential\",\n    \"credentials\",\n    \"puk\",\n    \"pukcode\"\n   ],\n   \"suffix\": [\n    \"password\",\n    \"passwd\",\n    \"passphrase\",\n    \"sifre\",\n    \"parola\",\n    \"pincode\"\n   ],\n   \"exclude\": [\n    \"passwordpolicy\",\n    \"passwordrules\",\n    \"passwordexpired\",\n    \"passwordexpiresat\",\n    \"passwordchangedat\",\n    \"passwordlastchanged\",\n    \"passwordreset\",\n    \"passwordresetrequired\",\n    \"haspassword\",\n    \"ispassword\",\n    \"forgotpassword\",\n    \"showpassword\",\n    \"passwordstrength\",\n    \"passwordminlength\"\n   ]\n  },\n  {\n   \"id\": \"secret.token\",\n   \"class\": \"secret\",\n   \"exact\": [\n    \"token\",\n    \"jwt\",\n    \"authtoken\",\n    \"bearer\",\n    \"accesstoken\",\n    \"refreshtoken\",\n    \"idtoken\",\n    \"sessiontoken\",\n    \"apitoken\",\n    \"csrftoken\",\n    \"xsrftoken\",\n    \"csrf\",\n    \"xsrf\",\n    \"oauthtoken\",\n    \"oauthtokensecret\",\n    \"authcode\",\n    \"authorizationcode\",\n    \"codeverifier\",\n    \"nonce\",\n    \"signature\",\n    \"assertion\",\n    \"samlresponse\",\n    \"ticket\",\n    \"xgoogfirebaseinstallationsauth\"\n   ],\n   \"suffix\": [\n    \"token\",\n    \"jwt\"\n   ],\n   \"exclude\": [\n    \"tokentype\",\n    \"tokencount\",\n    \"tokens\",\n    \"tokenexpiry\",\n    \"tokenexpiresin\",\n    \"tokenexpiresat\",\n    \"tokenttl\",\n    \"tokenlimit\",\n    \"maxtokens\",\n    \"inputtokens\",\n    \"outputtokens\",\n    \"totaltokens\",\n    \"prompttokens\",\n    \"completiontokens\",\n    \"nextpagetoken\",\n    \"pagetoken\",\n    \"nexttoken\",\n    \"continuationtoken\",\n    \"cursortoken\",\n    \"synctoken\",\n    \"paginationtoken\",\n    \"lasttoken\"\n   ]\n  },\n  {\n   \"id\": \"secret.key\",\n   \"class\": \"secret\",\n   \"exact\": [\n    \"apikey\",\n    \"apisecret\",\n    \"secret\",\n    \"secretkey\",\n    \"clientsecret\",\n    \"privatekey\",\n    \"accesskey\",\n    \"secretaccesskey\",\n    \"signingkey\",\n    \"signingsecret\",\n    \"webhooksecret\",\n    \"appsecret\",\n    \"consumersecret\",\n    \"masterkey\",\n    \"encryptionkey\",\n    \"licensekey\",\n    \"sharedsecret\",\n    \"hmac\",\n    \"hmackey\",\n    \"totpsecret\",\n    \"otpsecret\",\n    \"mfasecret\",\n    \"recoverycodes\",\n    \"backupcodes\",\n    \"connectionstring\",\n    \"enckey\",\n    \"encryptionsecret\"\n   ],\n   \"suffix\": [\n    \"apikey\",\n    \"secret\",\n    \"secretkey\",\n    \"privatekey\",\n    \"accesskey\",\n    \"signingkey\"\n   ],\n   \"exclude\": [\n    \"secretquestion\",\n    \"hassecret\",\n    \"secretname\",\n    \"secretid\",\n    \"secretref\",\n    \"secretversion\",\n    \"apikeyid\",\n    \"apikeyname\",\n    \"apikeyprefix\",\n    \"accesskeyid\"\n   ]\n  },\n  {\n   \"id\": \"secret.otp\",\n   \"class\": \"secret\",\n   \"exact\": [\n    \"otp\",\n    \"otpcode\",\n    \"totp\",\n    \"totpcode\",\n    \"mfacode\",\n    \"twofactorcode\",\n    \"2facode\",\n    \"verificationcode\",\n    \"verifycode\",\n    \"smscode\",\n    \"smsotp\",\n    \"onetimepassword\",\n    \"onetimecode\",\n    \"confirmationcode\",\n    \"dogrulamakodu\",\n    \"onaykodu\",\n    \"smskodu\"\n   ],\n   \"suffix\": [\n    \"otp\",\n    \"otpcode\",\n    \"verificationcode\",\n    \"smscode\"\n   ],\n   \"exclude\": [\n    \"otplength\",\n    \"otpexpiresin\",\n    \"otpexpiresat\",\n    \"otpenabled\",\n    \"otprequired\",\n    \"otpchannel\"\n   ]\n  },\n  {\n   \"id\": \"secret.session\",\n   \"class\": \"secret\",\n   \"exact\": [\n    \"sessionid\",\n    \"sid\",\n    \"sessid\",\n    \"phpsessid\",\n    \"jsessionid\",\n    \"aspnetsessionid\",\n    \"connectsid\",\n    \"sessionkey\",\n    \"sessioncookie\",\n    \"cookie\",\n    \"cookies\",\n    \"setcookie\"\n   ],\n   \"suffix\": [\n    \"sessionid\",\n    \"sessionkey\"\n   ],\n   \"exclude\": []\n  },\n  {\n   \"id\": \"finance.card\",\n   \"class\": \"finance\",\n   \"exact\": [\n    \"cardnumber\",\n    \"cardno\",\n    \"cardnum\",\n    \"pan\",\n    \"ccnumber\",\n    \"ccnum\",\n    \"creditcard\",\n    \"creditcardnumber\",\n    \"debitcardnumber\",\n    \"primaryaccountnumber\",\n    \"kartno\",\n    \"kartnumarasi\",\n    \"kredikartino\",\n    \"kredikartinumarasi\"\n   ],\n   \"suffix\": [\n    \"cardnumber\",\n    \"cardno\",\n    \"kartno\",\n    \"kartnumarasi\"\n   ],\n   \"exclude\": [\n    \"maskedcardnumber\",\n    \"cardnumbermasked\",\n    \"cardnumberlast4\",\n    \"lastfourdigits\"\n   ]\n  },\n  {\n   \"id\": \"finance.cvv\",\n   \"class\": \"finance\",\n   \"exact\": [\n    \"cvv\",\n    \"cvc\",\n    \"cvv2\",\n    \"cvc2\",\n    \"cvn\",\n    \"cid\",\n    \"cardcvv\",\n    \"cardcvc\",\n    \"cardsecuritycode\",\n    \"securitycode\",\n    \"cvvcode\",\n    \"guvenlikkodu\"\n   ],\n   \"suffix\": [\n    \"cvv\",\n    \"cvc\",\n    \"cvv2\",\n    \"cvc2\"\n   ],\n   \"exclude\": []\n  },\n  {\n   \"id\": \"finance.expiry\",\n   \"class\": \"finance\",\n   \"exact\": [\n    \"expiry\",\n    \"expirydate\",\n    \"expdate\",\n    \"expiration\",\n    \"expirationdate\",\n    \"cardexpiry\",\n    \"cardexpiration\",\n    \"expiremonth\",\n    \"expireyear\",\n    \"expmonth\",\n    \"expyear\",\n    \"expirymonth\",\n    \"expiryyear\",\n    \"sonkullanmatarihi\",\n    \"sonkullanma\"\n   ],\n   \"suffix\": [\n    \"cardexpiry\",\n    \"cardexpiration\"\n   ],\n   \"exclude\": []\n  },\n  {\n   \"id\": \"finance.account\",\n   \"class\": \"finance\",\n   \"exact\": [\n    \"iban\",\n    \"ibanno\",\n    \"ibannumber\",\n    \"bankaccount\",\n    \"bankaccountnumber\",\n    \"bankaccountno\",\n    \"routingnumber\",\n    \"sortcode\",\n    \"swift\",\n    \"swiftcode\",\n    \"bic\",\n    \"hesapno\",\n    \"hesapnumarasi\",\n    \"accountnumber\",\n    \"accountno\"\n   ],\n   \"suffix\": [\n    \"iban\",\n    \"bankaccountnumber\",\n    \"hesapno\",\n    \"accountnumber\"\n   ],\n   \"exclude\": [\n    \"ibanvalid\",\n    \"hasiban\"\n   ]\n  },\n  {\n   \"id\": \"govid.national\",\n   \"class\": \"govid\",\n   \"exact\": [\n    \"tckn\",\n    \"tckimlikno\",\n    \"tckimliknumarasi\",\n    \"tcno\",\n    \"tcknno\",\n    \"kimlikno\",\n    \"kimliknumarasi\",\n    \"nationalid\",\n    \"nationalidnumber\",\n    \"nationalidentitynumber\",\n    \"identitynumber\",\n    \"identityno\",\n    \"citizenshipnumber\",\n    \"ssn\",\n    \"socialsecuritynumber\",\n    \"nin\",\n    \"taxidentificationnumber\",\n    \"vkn\",\n    \"tin\",\n    \"taxnumber\",\n    \"taxno\",\n    \"vergino\",\n    \"vergikimlikno\"\n   ],\n   \"suffix\": [\n    \"tckn\",\n    \"tckimlikno\",\n    \"kimlikno\",\n    \"nationalid\",\n    \"identitynumber\",\n    \"ssn\",\n    \"taxnumber\"\n   ],\n   \"exclude\": []\n  },\n  {\n   \"id\": \"govid.document\",\n   \"class\": \"govid\",\n   \"exact\": [\n    \"passport\",\n    \"passportnumber\",\n    \"passportno\",\n    \"pasaportno\",\n    \"pasaportnumarasi\",\n    \"driverlicense\",\n    \"driverslicense\",\n    \"driverlicensenumber\",\n    \"driverslicensenumber\",\n    \"ehliyetno\",\n    \"idcardnumber\",\n    \"idcardserial\",\n    \"kimlikseri\",\n    \"kimlikserino\"\n   ],\n   \"suffix\": [\n    \"passportnumber\",\n    \"passportno\",\n    \"licensenumber\"\n   ],\n   \"exclude\": []\n  },\n  {\n   \"id\": \"personal.email\",\n   \"class\": \"personal\",\n   \"exact\": [\n    \"email\",\n    \"emailaddress\",\n    \"mail\",\n    \"eposta\",\n    \"epostaadresi\",\n    \"useremail\",\n    \"contactemail\"\n   ],\n   \"suffix\": [\n    \"email\",\n    \"emailaddress\",\n    \"eposta\"\n   ],\n   \"exclude\": [\n    \"emailverified\",\n    \"isemailverified\",\n    \"emailenabled\",\n    \"emailnotifications\",\n    \"emailoptin\",\n    \"emailcount\",\n    \"emailtemplate\",\n    \"emailtype\",\n    \"emailstatus\",\n    \"emailsent\"\n   ]\n  },\n  {\n   \"id\": \"personal.phone\",\n   \"class\": \"personal\",\n   \"exact\": [\n    \"phone\",\n    \"phonenumber\",\n    \"phoneno\",\n    \"mobile\",\n    \"mobilephone\",\n    \"mobilenumber\",\n    \"msisdn\",\n    \"gsm\",\n    \"gsmno\",\n    \"cellphone\",\n    \"telefon\",\n    \"telefonno\",\n    \"telefonnumarasi\",\n    \"ceptelefonu\"\n   ],\n   \"suffix\": [\n    \"phone\",\n    \"phonenumber\",\n    \"msisdn\",\n    \"gsmno\",\n    \"telefon\"\n   ],\n   \"exclude\": [\n    \"phoneverified\",\n    \"isphoneverified\",\n    \"phonecountrycode\",\n    \"phonetype\"\n   ]\n  },\n  {\n   \"id\": \"personal.name\",\n   \"class\": \"personal\",\n   \"exact\": [\n    \"firstname\",\n    \"lastname\",\n    \"fullname\",\n    \"surname\",\n    \"givenname\",\n    \"familyname\",\n    \"middlename\",\n    \"maidenname\",\n    \"ad\",\n    \"soyad\",\n    \"adsoyad\",\n    \"adisoyadi\",\n    \"isim\",\n    \"soyisim\",\n    \"cardholdername\",\n    \"cardholder\",\n    \"holdername\",\n    \"accountholdername\",\n    \"customername\",\n    \"recipientname\",\n    \"receivername\",\n    \"alicadi\"\n   ],\n   \"suffix\": [\n    \"firstname\",\n    \"lastname\",\n    \"fullname\",\n    \"surname\",\n    \"holdername\",\n    \"customername\"\n   ],\n   \"exclude\": []\n  },\n  {\n   \"id\": \"personal.address\",\n   \"class\": \"personal\",\n   \"exact\": [\n    \"address\",\n    \"addressline\",\n    \"addressline1\",\n    \"addressline2\",\n    \"street\",\n    \"streetaddress\",\n    \"fulladdress\",\n    \"billingaddress\",\n    \"shippingaddress\",\n    \"deliveryaddress\",\n    \"adres\",\n    \"acikadres\",\n    \"zipcode\",\n    \"postalcode\",\n    \"postcode\",\n    \"postakodu\"\n   ],\n   \"suffix\": [\n    \"addressline1\",\n    \"addressline2\",\n    \"streetaddress\"\n   ],\n   \"exclude\": [\n    \"ipaddress\",\n    \"macaddress\",\n    \"emailaddress\",\n    \"walletaddress\",\n    \"serveraddress\",\n    \"remoteaddress\",\n    \"addresstype\",\n    \"addressid\"\n   ]\n  },\n  {\n   \"id\": \"personal.birth\",\n   \"class\": \"personal\",\n   \"exact\": [\n    \"birthdate\",\n    \"dateofbirth\",\n    \"dob\",\n    \"birthday\",\n    \"dogumtarihi\"\n   ],\n   \"suffix\": [\n    \"birthdate\",\n    \"dateofbirth\"\n   ],\n   \"exclude\": []\n  }\n ],\n \"valueDetectors\": [\n  {\n   \"id\": \"value.card\",\n   \"class\": \"finance\",\n   \"note\": \"13-19 digits, spaces or dashes allowed, Luhn, known IIN prefix (Visa, Mastercard, Amex, Troy, Discover, UnionPay, JCB, Maestro)\"\n  },\n  {\n   \"id\": \"value.iban\",\n   \"class\": \"finance\",\n   \"note\": \"2 letters + 2 digits + 11-30 alphanumerics, ISO 13616 mod 97 == 1; TR must be 26 chars\"\n  },\n  {\n   \"id\": \"value.tckn\",\n   \"class\": \"govid\",\n   \"note\": \"11 digits, first not 0, both TC kimlik check digits\"\n  },\n  {\n   \"id\": \"value.jwt\",\n   \"class\": \"secret\",\n   \"note\": \"three base64url parts, first two start with eyJ\"\n  },\n  {\n   \"id\": \"value.bearer\",\n   \"class\": \"secret\",\n   \"note\": \"'Bearer ' or 'Basic ' followed by 8+ token characters\"\n  },\n  {\n   \"id\": \"value.privatekey\",\n   \"class\": \"secret\",\n   \"note\": \"-----BEGIN ... PRIVATE KEY-----\"\n  },\n  {\n   \"id\": \"value.email\",\n   \"class\": \"personal\",\n   \"note\": \"local@domain.tld\"\n  },\n  {\n   \"id\": \"value.phone_tr\",\n   \"class\": \"personal\",\n   \"note\": \"Turkish mobile: optional +90\/0 then 5xx xxx xx xx\"\n  }\n ],\n \"maskToken\": \"***\"\n}\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 610,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 639,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Array",
+      "offset": 675,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Dictionary",
+      "offset": 712,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Array",
+      "offset": 747,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Dictionary",
+      "offset": 789,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Array",
+      "offset": 834,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 854,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Array",
+      "offset": 898,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1106,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Array",
+      "offset": 1266,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1307,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "StringLiteral",
+      "offset": 1368,
+      "length": 9,
+      "value": "\"classes\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Dictionary",
+      "offset": 1401,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1451,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1486,
+      "length": 3,
+      "value": "200"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1518,
+      "length": 3,
+      "value": "300"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1547,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4355,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4400,
+      "length": 3,
+      "value": "500"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 4461,
+      "length": 4,
+      "value": "0.05"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "Array",
+      "offset": 4718,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/AutoMaskingManager.swift",
+      "kind": "StringLiteral",
+      "offset": 20175,
+      "length": 18,
+      "value": "\"0123456789abcdef\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1062,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1066,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1071,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1076,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1081,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1122,
+      "length": 4,
+      "value": "2000"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1157,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1277,
+      "length": 4,
+      "value": "5000"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1318,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1379,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "Dictionary",
+      "offset": 1424,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "Array",
+      "offset": 1456,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "Dictionary",
+      "offset": 1562,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "Array",
+      "offset": 1634,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "Dictionary",
+      "offset": 1757,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1838,
+      "length": 28,
+      "value": "\"com.logdrop.masking.shapes\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/masking\/FieldShapeStore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1916,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/OtlpSpanExporter.swift",
       "kind": "IntegerLiteral",
       "offset": 1950,
@@ -14768,7 +15742,7 @@
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/utils\/LogDropLoggingURLProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 35129,
+      "offset": 35446,
       "length": 1,
       "value": "0"
     },
@@ -14838,191 +15812,198 @@
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16421,
+      "offset": 15846,
       "length": 7,
       "value": "\"ERROR\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16448,
+      "offset": 15873,
       "length": 9,
       "value": "\"WARNING\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16474,
+      "offset": 15899,
       "length": 6,
       "value": "\"INFO\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16498,
+      "offset": 15923,
       "length": 7,
       "value": "\"DEBUG\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16523,
+      "offset": 15948,
       "length": 7,
       "value": "\"CRASH\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16548,
+      "offset": 15973,
       "length": 7,
       "value": "\"EVENT\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16574,
+      "offset": 15999,
       "length": 8,
       "value": "\"HEADER\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16605,
+      "offset": 16030,
       "length": 12,
       "value": "\"DEVICEINFO\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/LogDrop.swift",
       "kind": "StringLiteral",
-      "offset": 16645,
+      "offset": 16070,
       "length": 18,
       "value": "\"NETWORK_ACTIVITY\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "StringLiteral",
-      "offset": 8420,
+      "offset": 8631,
       "length": 7,
       "value": "\"lgdrp\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 15542,
+      "offset": 15753,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "StringLiteral",
-      "offset": 15667,
+      "offset": 15878,
       "length": 25,
       "value": "\"logdrop.push.inAppQueue\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 18517,
+      "offset": 18728,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 18558,
+      "offset": 18769,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "StringLiteral",
-      "offset": 18684,
+      "offset": 18895,
       "length": 35,
       "value": "\"logdrop.push.pendingReceiveEvents\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "StringLiteral",
-      "offset": 25484,
+      "offset": 25695,
       "length": 15,
       "value": "\"OPEN_DEEPLINK\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 29348,
+      "offset": 29559,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 37411,
+      "offset": 37622,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 38132,
+      "offset": 38343,
       "length": 3,
       "value": "500"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 38178,
+      "offset": 38389,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 52952,
+      "offset": 53233,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 53348,
+      "offset": 53629,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 56169,
+      "offset": 56450,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 56699,
+      "offset": 56980,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 58104,
+      "offset": 58385,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 58151,
+      "offset": 58432,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropPushManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 61119,
+      "offset": 61400,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/push\/LogDropStoreReviewRequester.swift",
+      "kind": "StringLiteral",
+      "offset": 590,
+      "length": 16,
+      "value": "\"REQUEST_REVIEW\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/network\/HeaderInterceptor.swift",
@@ -15749,104 +16730,104 @@
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 134,
-      "length": 8,
-      "value": "\"2.1.20\""
+      "length": 14,
+      "value": "\"2.2.0-alpha5\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 169,
+      "offset": 175,
       "length": 27,
       "value": "\"https:\/\/server.logdrop.io\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 230,
+      "offset": 236,
       "length": 14,
       "value": "\"\/api\/v2\/sdk\/\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 281,
+      "offset": 287,
       "length": 14,
       "value": "\"mHl9w0BAQEFE\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 336,
+      "offset": 342,
       "length": 394,
       "value": "\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAw9+vhHStZnwIs8CJK0INVHLIrQKlp+q+6tTnrJjEz0+krm6MJpEaLn3P9McGxvyOR2pEtQetr8scJxBkAEqvfraEiSZsY270FR6kW8Ef5vYmSyHJh5XzoDKJJZPDxP0F4a6znLBHTvTVuFKTkEglu30Jkslc7+eIEvPBnprYTdm00ws81SMkZJNDGtQp7NeCPiPI9yC11ZpduSmTM3MxQRWi1k4p7x\/2\/BCT8YHxPMSAa70NqCDMF11kXm3xdp3bHMYuhY+qit+apXrgWuFEEv3ZnNZV5EYgsiW6231Mr\/hnMWsCwxmilxZaDkdsedwO2lHnODvvfYKybQSXaQmwtQIDAQAB\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "Array",
-      "offset": 768,
+      "offset": 774,
       "length": 35,
       "value": "[\"server.logdrop.io\", \"logdrop.io\"]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 843,
+      "offset": 849,
       "length": 11,
       "value": "\"whitelist\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 897,
+      "offset": 903,
       "length": 15,
       "value": "\"ip_reputation\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 955,
+      "offset": 961,
       "length": 15,
       "value": "\"risk_detected\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1007,
+      "offset": 1013,
       "length": 9,
       "value": "\"cleared\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1053,
+      "offset": 1059,
       "length": 9,
       "value": "\"expired\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1097,
+      "offset": 1103,
       "length": 3,
       "value": "128"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1103,
+      "offset": 1109,
       "length": 4,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1155,
+      "offset": 1161,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1160,
+      "offset": 1166,
       "length": 4,
       "value": "1024"
     },
@@ -17085,35 +18066,35 @@
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/utils\/NetworkActivityLogger.swift",
       "kind": "StringLiteral",
-      "offset": 10031,
+      "offset": 9667,
+      "length": 33,
+      "value": "\"com.logdrop.http.bridge-records\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/utils\/NetworkActivityLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 13602,
       "length": 31,
       "value": "\"LogDropNetworkActivityTracker\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/utils\/NetworkActivityLogger.swift",
       "kind": "StringLiteral",
-      "offset": 10124,
+      "offset": 13695,
       "length": 17,
       "value": "\"NetworkActivity\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/utils\/NetworkActivityLogger.swift",
       "kind": "StringLiteral",
-      "offset": 18303,
+      "offset": 22019,
       "length": 16,
       "value": "\"…[TRUNCATED]\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/utils\/NetworkActivityLogger.swift",
-      "kind": "Array",
-      "offset": 18530,
-      "length": 205,
-      "value": "[\"authorization\", \"proxy-authorization\", \"cookie\", \"set-cookie\", \"x-api-key\", \"x-auth-token\", \"x-session-token\", \"x-logdrop-signature\"]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/utils\/NetworkActivityLogger.swift",
       "kind": "StringLiteral",
-      "offset": 19103,
+      "offset": 22707,
       "length": 48,
       "value": "\"(body omitted due to unsupported content type)\""
     },
@@ -17330,133 +18311,133 @@
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 22145,
+      "offset": 22300,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 43522,
+      "offset": 43677,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 61184,
+      "offset": 61339,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 67340,
+      "offset": 67495,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 74692,
+      "offset": 75265,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 77018,
+      "offset": 77591,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "StringLiteral",
-      "offset": 93239,
+      "offset": 93764,
       "length": 19,
       "value": "\"insertUser called\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 97939,
+      "offset": 98464,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 98181,
+      "offset": 98706,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "StringLiteral",
-      "offset": 98756,
+      "offset": 99281,
       "length": 33,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "StringLiteral",
-      "offset": 98764,
+      "offset": 99289,
       "length": 10,
       "value": "\" background time expired\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 102073,
+      "offset": 102598,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 102116,
+      "offset": 102641,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "Array",
-      "offset": 102165,
+      "offset": 102690,
       "length": 20,
       "value": "[400, 404, 413, 500]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 102536,
+      "offset": 103061,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 102605,
+      "offset": 103130,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 102650,
+      "offset": 103175,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "Array",
-      "offset": 104892,
+      "offset": 105417,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogDropManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 104921,
+      "offset": 105446,
       "length": 3,
       "value": "512"
     },
@@ -18044,9 +19025,16 @@
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1327,
+      "offset": 1854,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11947,
+      "length": 2,
+      "value": "64"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/LogUploadPolicy.swift",
@@ -19072,757 +20060,862 @@
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 10715,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 10766,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 10802,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 10848,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 10896,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 10933,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 10972,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 11011,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 11051,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 11090,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 11944,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 11984,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 12028,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 12069,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 12145,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 12941,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 12981,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 13025,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 13066,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 13465,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 17113,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 17205,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 17336,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 17455,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 17827,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 18196,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 18272,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 19550,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 19587,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 19628,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 19673,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 19710,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 21657,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 21698,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "BooleanLiteral",
-      "offset": 21741,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "IntegerLiteral",
-      "offset": 23055,
+      "offset": 11395,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "Array",
-      "offset": 23119,
+      "offset": 11485,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Dictionary",
+      "offset": 11603,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 11708,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Dictionary",
+      "offset": 11793,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 11915,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 23476,
+      "offset": 11958,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 12074,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12182,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12281,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12392,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13464,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 23507,
+      "offset": 13515,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 23610,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 23641,
-      "length": 2,
-      "value": "[]"
+      "kind": "BooleanLiteral",
+      "offset": 13551,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 25157,
+      "offset": 13597,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13645,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13682,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13721,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13760,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13800,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13839,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14693,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14733,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14777,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14818,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "Array",
-      "offset": 25229,
+      "offset": 14894,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 25594,
+      "offset": 15690,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 15730,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 15774,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 15815,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 16214,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 19862,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 19954,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 20085,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 20204,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 20576,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 20945,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 21021,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 22299,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 22336,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 22377,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 22422,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 22459,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 24406,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 24447,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 24490,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 25625,
+      "offset": 25804,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "Array",
-      "offset": 25705,
+      "offset": 25868,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
-      "kind": "Array",
-      "offset": 25736,
-      "length": 2,
-      "value": "[]"
+      "kind": "BooleanLiteral",
+      "offset": 26225,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 27418,
+      "offset": 26256,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "Array",
-      "offset": 27448,
+      "offset": 26359,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 26390,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 27487,
+      "offset": 27906,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 27978,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 28343,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 28374,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 28454,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 28485,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 30167,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "Array",
+      "offset": 30197,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 30236,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 28819,
+      "offset": 31568,
       "length": 30,
       "value": "\"io.initial.logdrop.sdk.proto\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 29003,
+      "offset": 31752,
       "length": 32,
       "value": "\"\u0000\u0002\u0000DAILY\u0000\u0001MONTHLY\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 29200,
+      "offset": 31949,
       "length": 31,
       "value": "\"\u0000\u0002\u0000EXACT\u0000\u0001PREFIX\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 29402,
+      "offset": 32151,
       "length": 171,
       "value": "\"\u0000\u0002\u0000IP_REPUTATION_THREAT_LEVEL_UNSPECIFIED\u0000\u0001IP_REPUTATION_THREAT_LEVEL_MEDIUM\u0000\u0001IP_REPUTATION_THREAT_LEVEL_HIGH\u0000\u0001IP_REPUTATION_THREAT_LEVEL_CRITICAL\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 29740,
+      "offset": 32489,
       "length": 26,
       "value": "\"\u0000\u0002\u0000ANY\u0000\u0001ALL\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 29984,
+      "offset": 32733,
       "length": 14,
       "value": "\".InitRequest\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 30065,
+      "offset": 32814,
       "length": 45,
       "value": "\"\u0000\u0002\u0002refreshToken\u0000\u0001deviceUuid\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 31638,
+      "offset": 34387,
       "length": 17,
       "value": "\".ConfigResponse\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 31722,
-      "length": 556,
-      "value": "\"\u0000\u0001perUserMaxFileSizeLimitInBytes\u0000\u0001perUserMinFileSizeLimitInBytes\u0000\u0001databaseMaxStorageLimitInBytes\u0000\u0001isSDKDisabled\u0000\u0001isHttpLoggingEnabled\u0000\u0001isCrashTrackingEnabled\u0000\u0001httpDomainBlackList\u0000\u0001sensitiveInfoFilter\u0000\u0001sslPinning\u0000\u0001accessToken\u0000\u0001limitType\u0000\u0001riskConfig\u0000\u0001activeIpReputationAction\u0000\u0001serverNowEpochMillis\u0000\u0001isEventTrackingEnabled\u0000\u0001httpPathBlackList\u0000\u0001httpPayloadCaptureConfig\u0000\u0001webPushConfig\u0000\u0001isAppHangTrackingEnabled\u0000\u0001isScreenTrackingEnabled\u0000\u0001logUploadPolicy\u0000\""
+      "offset": 34471,
+      "length": 570,
+      "value": "\"\u0000\u0001perUserMaxFileSizeLimitInBytes\u0000\u0001perUserMinFileSizeLimitInBytes\u0000\u0001databaseMaxStorageLimitInBytes\u0000\u0001isSDKDisabled\u0000\u0001isHttpLoggingEnabled\u0000\u0001isCrashTrackingEnabled\u0000\u0001httpDomainBlackList\u0000\u0001sensitiveInfoFilter\u0000\u0001sslPinning\u0000\u0001accessToken\u0000\u0001limitType\u0000\u0001riskConfig\u0000\u0001activeIpReputationAction\u0000\u0001serverNowEpochMillis\u0000\u0001isEventTrackingEnabled\u0000\u0001httpPathBlackList\u0000\u0001httpPayloadCaptureConfig\u0000\u0001webPushConfig\u0000\u0001isAppHangTrackingEnabled\u0000\u0001isScreenTrackingEnabled\u0000\u0001logUploadPolicy\u0000\u0001masking\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 32366,
+      "offset": 35129,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 32417,
+      "offset": 35180,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 32468,
+      "offset": 35231,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 32501,
+      "offset": 35264,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 32545,
+      "offset": 35308,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 32591,
+      "offset": 35354,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 32637,
+      "offset": 35400,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "Array",
-      "offset": 32684,
+      "offset": 35447,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "Array",
-      "offset": 32728,
+      "offset": 35491,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 33119,
+      "offset": 35882,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "Array",
-      "offset": 33278,
+      "offset": 36041,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 33419,
+      "offset": 36182,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "BooleanLiteral",
-      "offset": 33466,
+      "offset": 36229,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 44550,
+      "offset": 47701,
+      "length": 16,
+      "value": "\".MaskingConfig\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 47784,
+      "length": 214,
+      "value": "\"\u0000\u0001rulesVersion\u0000\u0001disabledRules\u0000\u0001classes\u0000\u0001exceptions\u0000\u0001extraNames\u0000\u0001learned\u0000\u0001strict\u0000\u0001safe\u0000\u0001shapeSamplesPerEndpoint\u0000\u0001legacyPatternsAppended\u0000\u0001autoMaskingDisabled\u0000\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 52363,
+      "length": 14,
+      "value": "\".MaskedField\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 52444,
+      "length": 58,
+      "value": "\"\u0000\u0001endpoint\u0000\u0001location\u0000\u0001path\u0000\u0001ruleId\u0000\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 54481,
       "length": 18,
       "value": "\".LogUploadPolicy\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 44635,
+      "offset": 54566,
       "length": 294,
       "value": "\"\u0000\u0001backgroundUploadEnabled\u0000\u0001backgroundUploadDelaySeconds\u0000\u0001errorUploadEnabled\u0000\u0001errorUploadDelaySeconds\u0000\u0001errorUploadMinIntervalSeconds\u0000\u0001sizeThresholdBytes\u0000\u0001maxPendingAgeSeconds\u0000\u0001minBytesForAgeUpload\u0000\u0001retryBaseDelaySeconds\u0000\u0001retryMaxDelaySeconds\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 49128,
+      "offset": 59059,
       "length": 24,
       "value": "\".HttpPathBlacklistRule\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 49219,
+      "offset": 59150,
       "length": 42,
       "value": "\"\u0000\u0001host\u0000\u0001path\u0000\u0001matchType\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 51006,
+      "offset": 60937,
       "length": 27,
       "value": "\".HttpPayloadCaptureConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 51100,
+      "offset": 61031,
       "length": 124,
       "value": "\"\u0000\u0001disableRequestHeaders\u0000\u0001disableRequestBody\u0000\u0001disableResponseHeaders\u0000\u0001disableResponseBody\u0000\u0001rules\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 53732,
+      "offset": 63663,
       "length": 25,
       "value": "\".HttpPayloadCaptureRule\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 53824,
+      "offset": 63755,
       "length": 150,
       "value": "\"\u0000\u0001host\u0000\u0001path\u0000\u0001matchType\u0000\u0001disableRequestHeaders\u0000\u0001disableRequestBody\u0000\u0001disableResponseHeaders\u0000\u0001disableResponseBody\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 57255,
+      "offset": 67186,
       "length": 16,
       "value": "\".WebPushConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 57338,
+      "offset": 67269,
       "length": 39,
       "value": "\"\u0000\u0001enabled\u0000\u0001vapidPublicKey\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 58899,
+      "offset": 68830,
       "length": 16,
       "value": "\".SdkRiskConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 58982,
+      "offset": 68913,
       "length": 109,
       "value": "\"\u0000\u0001httpWhitelist\u0000\u0001riskDetected\u0000\u0001ipReputationDetected\u0000\u0001appIntegrity\u0000\u0001screenCapture\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 63833,
+      "offset": 73764,
       "length": 21,
       "value": "\".AppIntegrityConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 63921,
+      "offset": 73852,
       "length": 110,
       "value": "\"\u0000\u0001androidSigningCertSha256\u0000\u0001iosTeamIds\u0000\u0001androidAllowedInstallers\u0000\u0001iosEnterpriseTrusted\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 66284,
+      "offset": 76215,
       "length": 22,
       "value": "\".ScreenCaptureConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 66373,
+      "offset": 76304,
       "length": 25,
       "value": "\"\u0000\u0001preventEnabled\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 67692,
+      "offset": 77623,
       "length": 26,
       "value": "\".HttpWhitelistRiskConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 67785,
+      "offset": 77716,
       "length": 48,
       "value": "\"\u0000\u0001enabled\u0000\u0001whitelist\u0000\u0001actions\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 69907,
+      "offset": 79838,
       "length": 21,
       "value": "\".HttpWhitelistEntry\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 69995,
+      "offset": 79926,
       "length": 28,
       "value": "\"\u0000\u0001domain\u0000\u0001path\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 71510,
+      "offset": 81441,
       "length": 22,
       "value": "\".SdkRiskActionConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 71599,
+      "offset": 81530,
       "length": 165,
       "value": "\"\u0000\u0001showPopupEnabled\u0000\u0001appBlockEnabled\u0000\u0001networkBlockEnabled\u0000\u0001blockedRequestPaths\u0000\u0001blockedDomains\u0000\u0001title\u0000\u0001message\u0000\u0001buttonText\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 75306,
+      "offset": 85237,
       "length": 21,
       "value": "\".RiskDetectedConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 75394,
+      "offset": 85325,
       "length": 89,
       "value": "\"\u0000\u0001riskPolicy\u0000\u0001enabled\u0000\u0001botDetectionEnabled\u0000\u0001otherRiskTypesEnabled\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 77927,
+      "offset": 87858,
       "length": 29,
       "value": "\".IpReputationDetectedConfig\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 78023,
+      "offset": 87954,
       "length": 21,
       "value": "\"\u0000\u0001riskPolicy\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 79620,
+      "offset": 89551,
       "length": 13,
       "value": "\".RiskPolicy\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 79700,
+      "offset": 89631,
       "length": 30,
       "value": "\"\u0000\u0001version\u0000\u0001rules\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 81202,
+      "offset": 91133,
       "length": 17,
       "value": "\".RiskPolicyRule\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 81286,
+      "offset": 91217,
       "length": 123,
       "value": "\"\u0000\u0001enabled\u0000\u0001priority\u0000\u0001matchType\u0000\u0001eventIds\u0000\u0001actionIds\u0000\u0001message\u0000\u0001title\u0000\u0001buttonText\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 84720,
+      "offset": 94651,
       "length": 21,
       "value": "\".IpReputationPolicy\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 84808,
+      "offset": 94739,
       "length": 30,
       "value": "\"\u0000\u0001version\u0000\u0001rules\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 86334,
+      "offset": 96265,
       "length": 25,
       "value": "\".IpReputationPolicyRule\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 86426,
+      "offset": 96357,
       "length": 111,
       "value": "\"\u0000\u0001enabled\u0000\u0001priority\u0000\u0001threatLevels\u0000\u0001actionIds\u0000\u0001message\u0000\u0001title\u0000\u0001buttonText\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 89633,
+      "offset": 99564,
       "length": 27,
       "value": "\".IpReputationActiveAction\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/config.pb.swift",
       "kind": "StringLiteral",
-      "offset": 89727,
+      "offset": 99658,
       "length": 153,
       "value": "\"\u0000\u0001signature\u0000\u0001eventId\u0000\u0001threatLevel\u0000\u0001riskScore\u0000\u0001actionIds\u0000\u0001expireAtEpochMillis\u0000\u0001message\u0000\u0001title\u0000\u0001buttonText\u0000\""
     },
@@ -19863,141 +20956,246 @@
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "Array",
+      "offset": 4771,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "Array",
+      "offset": 4852,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 14763,
+      "offset": 5246,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 14862,
+      "offset": 5506,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 14991,
+      "offset": 5605,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 15020,
+      "offset": 5636,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 15051,
+      "offset": 5741,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 20524,
+      "offset": 5824,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "Dictionary",
+      "offset": 5934,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6045,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 18171,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 18270,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 18399,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 18428,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 18459,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23932,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 20702,
+      "offset": 24110,
       "length": 30,
       "value": "\"io.initial.logdrop.sdk.proto\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 20946,
+      "offset": 24354,
       "length": 13,
       "value": "\".LogRequest\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 21026,
-      "length": 262,
-      "value": "\"\u0000\u0001content\u0000\u0001deviceUuid\u0000\u0002\u0002appVersion\u0000\u0001sdkVersion\u0000\u0001osVersion\u0000\u0001errorCount\u0000\u0001firstRealUserUuid\u0000\u0001uploadId\u0000\u0001sessionSummaries\u0000\u0001sentAtMs\u0000\u0001deviceRamMb\u0000\u0001batteryHealth\u0000\u0001batteryCycleCount\u0000\u0001storageMb\u0000\""
+      "offset": 24434,
+      "length": 280,
+      "value": "\"\u0000\u0001content\u0000\u0001deviceUuid\u0000\u0002\u0002appVersion\u0000\u0001sdkVersion\u0000\u0001osVersion\u0000\u0001errorCount\u0000\u0001firstRealUserUuid\u0000\u0001uploadId\u0000\u0001sessionSummaries\u0000\u0001sentAtMs\u0000\u0001deviceRamMb\u0000\u0001batteryHealth\u0000\u0001batteryCycleCount\u0000\u0001storageMb\u0000\u0001fieldShapes\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 26345,
+      "offset": 30040,
+      "length": 14,
+      "value": "\".FieldShapes\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 30121,
+      "length": 33,
+      "value": "\"\u0000\u0001endpoints\u0000\u0001fields\u0000\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 31645,
+      "length": 13,
+      "value": "\".FieldShape\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 31725,
+      "length": 170,
+      "value": "\"\u0000\u0001endpoint\u0000\u0001location\u0000\u0001path\u0000\u0001type\u0000\u0001count\u0000\u0001lenBucketMin\u0000\u0001lenBucketMax\u0000\u0001charClasses\u0000\u0001entropy\u0000\u0001detectors\u0000\u0001changePct\u0000\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 35785,
+      "length": 75,
+      "value": "\"\u0000\u0002\u0000FIELD_TYPE_UNSPECIFIED\u0000\u0001STRING\u0000\u0001NUMBER\u0000\u0001BOOLEAN\u0000\""
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 36081,
       "length": 17,
       "value": "\".SessionSummary\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 26429,
+      "offset": 36165,
       "length": 524,
       "value": "\"\u0000\u0001sessionId\u0000\u0001sessionStartMs\u0000\u0001logLines\u0000\u0001errorLines\u0000\u0001warnLines\u0000\u0001foregroundSeconds\u0000\u0001memorySumMbSeconds\u0000\u0001memoryObservedSeconds\u0000\u0001memoryPeakMb\u0000\u0001batteryDrainPercent\u0000\u0001batteryDrainObservedSeconds\u0000\u0001thermalSeriousSeconds\u0000\u0001thermalMax\u0000\u0001batteryTempMaxDeciCelsius\u0000\u0001framesTotal\u0000\u0001framesSlow\u0000\u0001framesFrozen\u0000\u0001lowMemoryWarnings\u0000\u0001netWifiSeconds\u0000\u0001netCellularSeconds\u0000\u0001netOfflineSeconds\u0000\u0001rxBytes\u0000\u0001txBytes\u0000\u0001screens\u0000\u0001cpuMs\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 27063,
+      "offset": 36799,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 27092,
+      "offset": 36828,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 27123,
+      "offset": 36859,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "IntegerLiteral",
-      "offset": 27153,
+      "offset": 36889,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "Array",
-      "offset": 27935,
+      "offset": 37671,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 39442,
+      "offset": 49178,
       "length": 16,
       "value": "\".ScreenSummary\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 39525,
+      "offset": 49261,
       "length": 304,
       "value": "\"\u0000\u0001name\u0000\u0001views\u0000\u0001foregroundMs\u0000\u0001framesTotal\u0000\u0001framesSlow\u0000\u0001framesFrozen\u0000\u0001cpuMs\u0000\u0001batteryDrainPercent\u0000\u0001batteryDrainObservedMs\u0000\u0001rxBytes\u0000\u0001txBytes\u0000\u0001memorySumMbMs\u0000\u0001memoryObservedMs\u0000\u0001memoryPeakMb\u0000\u0001thermalSeriousMs\u0000\u0001lowMemoryWarnings\u0000\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 45414,
+      "offset": 55150,
       "length": 14,
       "value": "\".LogResponse\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/generated\/proto\/log.pb.swift",
       "kind": "StringLiteral",
-      "offset": 45495,
+      "offset": 55231,
       "length": 25,
       "value": "\"\u0000\u0001remainingLimit\u0000\""
     },
@@ -20774,49 +21972,49 @@
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/metrics\/LogUploadMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 1378,
+      "offset": 1589,
       "length": 20,
       "value": "\"logdrop_storage_mb\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/metrics\/LogUploadMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 1438,
+      "offset": 1649,
       "length": 29,
       "value": "\"logdrop_storage_measured_at\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/metrics\/LogUploadMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1522,
+      "offset": 1733,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/metrics\/LogUploadMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1527,
+      "offset": 1738,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/metrics\/LogUploadMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1532,
+      "offset": 1743,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/metrics\/LogUploadMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 1620,
+      "offset": 1831,
       "length": 29,
       "value": "\"com.logdrop.metrics.storage\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/metrics\/LogUploadMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 1699,
+      "offset": 1910,
       "length": 5,
       "value": "false"
     }
