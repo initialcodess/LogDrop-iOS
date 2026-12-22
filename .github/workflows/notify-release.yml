@@ -22,6 +22,7 @@ jobs:
       - name: Notify Slack
         env:
           SLACK_WEBHOOK: ${{ secrets.SLACK_SDK_RELEASE_WEBHOOK }}
+          ACTOR: ${{ github.actor }}
           VERSION: ${{ github.ref_name }}
           TAG_URL: ${{ github.server_url }}/${{ github.repository }}/tree/${{ github.ref_name }}
         run: |
@@ -40,7 +41,21 @@ jobs:
             CHANGES+=$'\n'$(printf '%s\n' "$SUBJECTS" | head -n 15 | sed 's/^/• /')
             if [ "$TOTAL" -gt 15 ]; then CHANGES+=$'\n'"… ve $((TOTAL - 15)) commit daha"; fi
           fi
-          TEXT=":package: *iOS SDK ${VERSION}* yayınlandı
+          # CircleCI pushes the tag with a deploy key, so github.actor is the key's owner, not the releaser.
+          # ci/publish-logdrop-ios.sh (LogDrop_iOS_SDK) writes the releaser as a Released-by trailer instead.
+          # Without the trailer the actor counts only for a tag pushed by hand.
+          RELEASED_BY=$(git log -1 --format='%(trailers:key=Released-by,valueonly)' "$TAG" | head -n 1)
+          if [ -z "$RELEASED_BY" ] && [ "$(git log -1 --format='%an' "$TAG")" != "LogDrop CI" ]; then RELEASED_BY="$ACTOR"; fi
+          # Display names (GitHub login or git author name); anything not listed is shown as it is.
+          case "$RELEASED_BY" in
+            yunusinitialcode) RELEASED_BY="Yunus Dilber" ;;
+            ozgurbaykalinital|ozgurbaykalinitial|"Özgür Baykal Initial") RELEASED_BY="Özgür Baykal" ;;
+            burak-initialcode) RELEASED_BY="Burak Soykal" ;;
+          esac
+          RELEASED_BY=$(printf '%s' "$RELEASED_BY" | sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g')
+          BY_LINE=""
+          if [ -n "$RELEASED_BY" ]; then BY_LINE=$'\n'"Sürümü alan: ${RELEASED_BY}"; fi
+          TEXT=":package: *iOS SDK ${VERSION}* yayınlandı${BY_LINE}
           <${TAG_URL}|LogDrop-iOS ${VERSION}> (SPM / CocoaPods)${CHANGES}"
           jq -n --arg text "$TEXT" '{text: $text}' \
             | curl -fsS -X POST -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK"
