@@ -16738,7 +16738,7 @@
       "kind": "StringLiteral",
       "offset": 134,
       "length": 7,
-      "value": "\"2.2.0\""
+      "value": "\"2.2.1\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/internal\/Constants.swift",
@@ -19634,126 +19634,112 @@
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 793,
+      "offset": 729,
       "length": 13,
       "value": "\"app_version\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 832,
+      "offset": 768,
       "length": 11,
       "value": "\"sessionID\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 897,
-      "length": 20,
-      "value": "\"device_fingerprint\""
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
-      "kind": "StringLiteral",
-      "offset": 950,
+      "offset": 832,
       "length": 19,
       "value": "\"screen_resolution\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 997,
+      "offset": 879,
       "length": 14,
       "value": "\"screen_scale\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1037,
+      "offset": 919,
       "length": 12,
       "value": "\"att_status\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1079,
-      "length": 17,
-      "value": "\"free_disk_space\""
-    },
-    {
-      "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
-      "kind": "StringLiteral",
-      "offset": 1125,
+      "offset": 960,
       "length": 15,
       "value": "\"battery_level\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1169,
+      "offset": 1004,
       "length": 16,
       "value": "\"low_power_mode\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1210,
+      "offset": 1045,
       "length": 11,
       "value": "\"device_id\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1246,
+      "offset": 1081,
       "length": 11,
       "value": "\"user_uuid\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1289,
+      "offset": 1124,
       "length": 19,
       "value": "\"sim_operator_name\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1336,
+      "offset": 1171,
       "length": 14,
       "value": "\"device_model\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1384,
+      "offset": 1219,
       "length": 21,
       "value": "\"session_create_date\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1431,
+      "offset": 1266,
       "length": 12,
       "value": "\"os_version\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1476,
+      "offset": 1311,
       "length": 19,
       "value": "\"network_available\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1515,
+      "offset": 1350,
       "length": 5,
       "value": "\"gmt\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/LogDropSDK\/model\/DeviceInfo.swift",
       "kind": "StringLiteral",
-      "offset": 1564,
+      "offset": 1399,
       "length": 2,
       "value": "\"\""
     },
